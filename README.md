@@ -106,12 +106,19 @@ No data provided for histogram.
 ## Project Structure
 
 ├── data/
+
 │   └── adult.data
+
 ├── src/
+
 │   ├── main.py
+
 │   ├── plots.py
+
 │   └── [other_analysis_files.py]
+
 ├── README.md
+
 └── [other files]
 
 - `main.py` — Entry point.
