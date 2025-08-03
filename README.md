@@ -140,7 +140,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ---
 
+1. **Clone the Repository:**
 *Replace placeholders like `YOUR_GITHUB_USERNAME` and `YOUR_REPOSITORY_NAME` with your actual details before publishing.*
 
 
-1. **Clone the Repository:**
